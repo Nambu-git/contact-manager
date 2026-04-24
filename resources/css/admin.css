@@ -1,0 +1,476 @@
+@charset "UTF-8";
+
+/* 管理画面共通 */
+
+.adminContentsArea {
+    display: flex;
+}
+
+.adminHeader {
+    background-color: #fff;
+    width: 100%;
+}
+
+.rightContents {
+    background-color: #f5f9fc;
+    width: calc(100% - 170px);
+}
+
+.adminAside {
+    height: 100vh;
+    width: 170px;
+}
+
+.contentTitle {
+    font-size: 1.5rem;
+}
+
+.tableScroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 800px) {
+    .adminContentsArea {
+        display: block;
+    }
+    .rightContents {
+        width: 100%;
+    }
+    .adminAside {
+        height: auto;
+        width: auto;
+    }
+}
+
+/* ログイン */
+
+.loginFormArea {
+    box-shadow:
+        2px 2px 7px 1px rgb(0 0 0 / 8%),
+        -2px -2px 7px 1px rgb(0 0 0 / 8%);
+    max-width: 400px;
+    width: 90%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.login {
+    position: relative;
+    height: 100vh;
+    padding: 20vh 0;
+}
+
+.loginTitle {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.loginInput {
+    width: 100%;
+    padding: 8px 0;
+    margin: 20px auto;
+    border: solid 1px #cbcbcb;
+}
+
+.loginBtn {
+    width: 100%;
+    padding: 8px 0;
+    border-radius: 10px;
+    color: #fff;
+    background-color: rgb(50, 159, 122);
+}
+
+.loginBtn:hover {
+    opacity: 0.8;
+}
+
+/* ヘッダー */
+
+.headerAdmin {
+    text-align: right;
+    padding-right: 20px;
+}
+
+.headerLink {
+    background-color: #f2f2f2;
+    padding-left: 10px;
+}
+
+/* サイドバー */
+
+.leftContents {
+    background-color: rgb(63, 214, 164);
+}
+
+nav {
+    padding-top: 80px;
+}
+
+nav ul li {
+    text-align: left;
+    margin: 20px auto;
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.hamburger {
+    position: relative;
+    width: 30px;
+    height: 30px;
+}
+
+.hamburger span {
+    position: absolute;
+    top: 15px;
+    left: 125px;
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #fff;
+}
+
+.hamburger span:nth-child(2) {
+    top: 25px;
+}
+
+.hamburger span:nth-child(3) {
+    top: 35px;
+}
+
+@media (max-width: 800px) {
+    nav {
+        padding-top: 0;
+    }
+    nav ul {
+        display: flex;
+    }
+    nav ul li {
+        border: none;
+    }
+    nav ul li a {
+        font-size: 0.8rem;
+    }
+    .hamburger {
+        display: none;
+    }
+}
+
+/* コンテンツエリア */
+
+.contentTitle {
+    color: rgb(50, 159, 122);
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.contentTxt {
+    background-color: #f2f2f2;
+    padding: 1rem;
+    display: inline;
+    font-size: 1.1rem;
+}
+
+.contentHead {
+    display: flex;
+    padding: 30px;
+    max-width: 1200px;
+    justify-content: space-between;
+}
+
+.createBtn {
+    width: 100px;
+    padding: 10px;
+    background-color: rgb(63, 214, 164);
+    color: #fff;
+    border-radius: 10px;
+}
+
+.createBtn:hover {
+    opacity: 0.8;
+}
+
+/* 管理画面(HOME) */
+.homeTitle {
+    font-size: 1.5rem;
+    margin: 40px;
+}
+.homeContainer {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.HomeFlex {
+    display: flex;
+    justify-content: flex-start;
+    gap: 40px;
+}
+
+.HomeFlex h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+.HomeFlex a {
+    display: block;
+    text-align: center;
+    background-color: #d4d4d4;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.HomeFlex a:hover {
+    opacity: 0.8;
+}
+
+/* アカウント一覧画面 */
+table {
+    border: 1px solid #000;
+    width: 100%;
+    margin-left: 50px;
+    max-width: 1200px;
+}
+
+th {
+    background-color: #f2f1f1;
+}
+
+th,
+td {
+    text-align: center;
+    padding: 8px;
+    border: 1px solid #000;
+}
+
+.tableCreateLink {
+    display: block;
+    padding: 8px;
+    /* width: 80px; */
+    border-radius: 5px;
+    color: #fff;
+    background-color: rgb(50, 159, 122);
+}
+
+/* アカウント作成画面 */
+
+.createWrapper {
+    padding: 20px;
+}
+
+.userCreateTitle {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.btnFlex {
+    display: flex;
+    gap: 20px;
+}
+
+.saveBtn {
+    padding: 8px;
+    width: 80px;
+    border-radius: 10px;
+    color: #fff;
+    background-color: rgb(50, 159, 122);
+}
+
+.backBtn {
+    display: block;
+    text-align: center;
+    padding: 8px;
+    width: 80px;
+    border-radius: 10px;
+    color: #fff;
+    background-color: rgb(255, 82, 82);
+}
+
+.inputItem.new {
+    width: 60%;
+    max-width: 500px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    min-height: 150px;
+    border: 1px solid #cbcbcb;
+}
+
+@media (max-width: 800px) {
+    table {
+        margin-left: 0;
+    }
+    th,
+    td {
+        padding: 3px;
+    }
+    .inputItem.new {
+        width: 100%;
+    }
+}
+
+/* アカウント編集画面 */
+.userEditWrapper {
+    padding: 20px;
+}
+
+/* お問い合わせ管理画面 */
+
+.contactListTitle {
+    font-size: 1.3rem;
+    margin: 30px;
+    font-weight: bold;
+}
+
+.editBtn {
+    display: block;
+    padding: 4px 0;
+    border-radius: 5px;
+    color: #fff;
+    background-color: rgb(50, 159, 122);
+}
+
+.editBtn:hover {
+    opacity: 0.8;
+}
+
+.paginationArea {
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+    max-width: 1200px;
+}
+
+.pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.pagination li {
+    margin: 0;
+}
+
+.pagination li a,
+.pagination li span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    height: 42px;
+    padding: 0 14px;
+    background: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-right: none;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.pagination li:last-child a,
+.pagination li:last-child span {
+    border-right: 1px solid #d9d9d9;
+}
+
+.pagination .active span {
+    background: #f3f4f6;
+    color: #333;
+    font-weight: bold;
+}
+
+.pagination li a:hover {
+    background: #f7f7f7;
+}
+
+.pagination .disabled span {
+    background: #fafafa;
+    color: #bbb;
+}
+
+.paginationArea svg {
+    width: 16px;
+    height: 16px;
+}
+
+nav div:first-child {
+    display: none;
+}
+
+nav span[aria-label],
+nav a[rel="prev"],
+nav a[rel="next"] {
+    display: none;
+}
+
+.deleteBtn {
+    display: block;
+    margin: 0 auto;
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.deleteBtn:hover {
+    opacity: 0.8;
+}
+
+/* お問い合わせ編集画面 */
+
+.contactWrapper {
+    padding: 20px;
+}
+
+.customerInfo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.editTitle {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.formBox {
+    margin-bottom: 20px;
+}
+
+.statusSelect {
+    display: block;
+    width: 30%;
+    border: 1px solid #000;
+}
+
+.remarks {
+    display: block;
+    width: 30%;
+}
+
+.registerBtn {
+    background: #59c18b;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    padding: 12px 40px;
+}
+
+.registerBtn:hover {
+    opacity: 0.8;
+}
